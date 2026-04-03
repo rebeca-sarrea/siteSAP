@@ -1,0 +1,278 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site SAP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="nav">
+            <h1>Component Customizing /SCMTMS/WDCC_FWD_ORDER, Main Page "$OTR:/SCMTMS/UI_CMN/FORWARDING_ORDER"</h1>
+
+            <div class="menu">
+
+                <ul> <button> <img id="navimg" src="assets/save.png" alt=""> save</button> </ul>
+                <ul> <button> <img id="navimg" src="assets/x.webp" alt=""> cancel</button> </ul>
+                <ul> <button> <img id="navimg" src="assets/lapis.png" alt=""> Edit</button> </ul>
+                <ul> <button> <img id="navimg" src="assets/save-file-icon.webp" alt=""> Save Draft</button> </ul>
+                <ul> <button> Load Draft </button> </ul>
+                <ul> <button> <img id="navimg" src="assets/vai-e-volta.png" alt=""> </button> </ul>
+                <ul> <button> <img id="navimg" src="assets/voltas.png" alt=""> Undo</button> </ul>
+                <ul> <button> <img id="navimg" src="assets/avancar.png" alt=""> Redo</button> </ul>
+                <ul> <button> Check </button> </ul>
+                <ul> <button> <img id="navimg" src="assets/1.png" alt=""> </button> </ul>
+                <ul> <button> <img id="navimg" src="assets/2.png" alt=""> </button> </ul>
+                <ul> <button> <img id="navimg" src="assets/3.png" alt=""> </button> </ul>
+                <ul> <button> Additional Functions </button> </ul>
+        </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="nav_over_atri">
+            <section>
+                <div class="ngv">
+                    <h1>Navigation</h1>
+                    <h3>Repositories</h3>
+                </div>
+
+                <div class="menu_tabela">
+                    <ul id="ul"> <button> <img id="navimg" src="assets/sol.png" alt=""> New</button> </ul>
+                    <ul id="ul"> <button> <img id="navimg" src="assets/lixo.png" alt=""> </button> </ul>
+                    <ul id="ul"> <button> <img id="navimg" src="assets/papel.png" alt=""> </button> </ul>
+                    <ul id="ul"> <button> Up </button> </ul>
+                    <ul id="ul"> <button> Down </button> </ul>
+                    <ul id="ul"> <button> <img id="navimg" src="assets/pessoa.png" alt=""> </button> </ul>
+                </div>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th></th>
+                            <th>Page Type</th>
+                            <th>Page Id</th>
+                            <th>Title</th>
+
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td></td>
+                            <td>Initial Page</td>
+                            <td>INIT</td>
+                            <td>$OTR:/SCMT</td>
+                        </tr>
+                        <tr class="linha">
+                            <td class="coluna"></td>
+                            <td>Main Page</td>
+                            <td>MAIN</td>
+                            <td>$OTR:/SCMT</td>
+                        </tr>
+                        <tr>
+                            <td></td>
+                            <td>Main Page</td>
+                            <td>MAIN_FAST_E</td>
+                            <td>$OTR:/SCMT</td>
+                        </tr>
+                        <tr>
+                            <td></td>
+                            <td>Main Page</td>
+                            <td>MAIN_FAST_E</td>
+                            <td>$OTR:/SCMT</td>
+                        </tr>
+                        <tr>
+                            <td></td>
+                            <td>Dialog Box</td>
+                            <td>ADDRESS_DE</td>
+                            <td>$OTR:/SCMT</td>
+                        </tr>
+                        <tr>
+                            <td></td>
+                            <td>Dialog Box</td>
+                            <td>ACT_LIST</td>
+                            <td>$OTR:/SCMT</td>
+                        </tr>
+                        <tr>
+                            <td></td>
+                            <td>Dialog Box</td>
+                            <td>NOTE_HLP</td>
+                            <td>$OTR:/BOFU</td>
+                        </tr>
+                        <tr>
+                            <td></td>
+                            <td>Dialog Box</td>
+                            <td>SEC_FILING_R</td>
+                            <td>$OTR:/SCMT</td>
+                        </tr>
+                        <tr>
+                            <td></td>
+                            <td>Dialog Box</td>
+                            <td>SEC_FILING_C</td>
+                            <td>$OTR:/SCMT</td>
+                        </tr>
+                        <tr>
+                            <td></td>
+                            <td>Dialog Box</td>
+                            <td>REPACT_NOTE</td>
+                            <td>$OTR:/SCMT</td>
+                        </tr>
+                        <tr>
+                            <td></td>
+                            <td>Dialog Box</td>
+                            <td>REPACT_ATF</td>
+                            <td>$OTR:/SCMT</td>
+                        </tr>
+                </table>
+
+            </section>
+            
+            <section class="overview">
+                <div id="titulo_over">
+                    <h1>Overview Page Schema</h1>
+                    <h4>Toolbar Schema Wire Schema</h4>
+                </div>
+
+                <div class="menu_over">
+                    <ul id="ul"> <button> <img id="navimg" src="assets/papel+.png" alt=""> Page Master Area</button>
+                    </ul>
+                    <ul id="ul"> <button> <img id="navimg" src="assets/papel+.png" alt=""> Section</button> </ul>
+                    <ul id="ul"> <button> <img id="navimg" src="assets/papel+.png" alt=""> UIBB</button> </ul>
+                    <ul id="ul"> <button> <img id="navimg" src="assets/lixo.png" alt=""></button> </ul>
+                    <ul id="ul"> <button> Up </button> </ul>
+                    <ul id="ul"> <button> Down </button> </ul>
+                    <ul id="ul"> <button> Configure UIBB </button> </ul>
+                    <ul id="ul"> <button> <img id="navimg" src="assets/Homem_chave.png" alt=""></button> </ul>
+                </div>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th></th>
+                            <th>Element</th>
+                            <th>Component</th>
+                            <th>Config ID</th>
+                            <th>Window Name</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td></td>
+                            <td> <img id="table_vrd" src="assets/table_verde.png" alt=""> Section: section_1</td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+
+                        <tr>
+                            <td></td>
+                            <td> <img id="table_vrd" src="assets/table_amarela.png" alt=""> UIBB: $ORT:/SCMTMS/UI_...
+                            </td>
+                            <td>FPM_FORM_UIBB_GL2</td>
+                            <td>/SCMTMS/WDCC_FWO_GEN</td>
+                            <td>FORM_WINDOW</td>
+                        </tr>
+
+                        <tr class="linha">
+                            <td class="coluna"></td>
+                            <td> <img id="table_vrd" src="assets/table_amarela.png" alt=""> UIBB: $ORT:/SCMTMS/UI_...
+                            </td>
+                            <td>FPM_FORM_UIBB_GL2</td>
+                            <td>/SCMTMS/WDCC_CMN_ADMINDATA</td>
+                            <td>FORM_WINDOW</td>
+                        </tr>
+
+                        <tr>
+                            <td></td>
+                            <td> <img id="table_vrd" src="assets/table_amarela.png" alt=""> UIBB: $ORT:/SCMTMS/UI_...
+                            </td>
+                            <td>FPM_TABBED_UIBB</td>
+                            <td>/SCMTMS/WDCC_TRQ_BUPA</td>
+                            <td>TABBED_WINDOW</td>
+                        </tr>
+
+                        <tr>
+                            <td></td>
+                            <td> <img id="table_vrd" src="assets/table_amarela.png" alt=""> UIBB: $ORT:/SCMTMS/UI_...
+                            </td>
+                            <td>FPM_TREE_UIBB</td>
+                            <td>/SCMTMS/WDCC_DOC_FLOW</td>
+                            <td>TREE_WINDOW</td>
+                        </tr>
+
+                        <tr>
+                            <td></td>
+                            <td> <img id="table_vrd" src="assets/table_amarela.png" alt=""> UIBB: $ORT:/SCMTMS/UI_...
+                            </td>
+                            <td>FPM_TABBED_UIBB</td>
+                            <td>/SCMTMS/WDCC_TCM_CHARGES_TA</td>
+                            <td>TABBED_WINDOW</td>
+                        </tr>
+                </table>
+
+            </section>
+
+            
+                </div>
+                <section class="Atributos">
+                <div id="titulo_atri">
+                    <h1>Attributes of UIBB: $OTR:/SCMTMS/UI_CMN/ADM_INFO</h1>
+                    <button id="butao"> Final Flags</button>
+                    </div>
+                    <div class="attributes">
+
+                        <div class="coluna_atri">
+                            <label> Window Name:</label>
+                            <input type="text" value="FORM_WINDOW">
+
+                            <label> Config ID:</label>
+                            <input type="text" value="/SCMTMS/WDCC_CMN_ADMINDATA">
+
+                            <label> Instance ID:</label>
+                            <input type="text">
+
+                            <label> Column:</label>
+                            <input type="number" value="1">
+
+                            <label> Row Number:</label>
+                            <select>
+                                <option>Visible</option>
+                                <option>Hidden and Excluded from Evene Loop</option>
+                                <option>Hidden but Processed in Event Loop</option>
+                            </select>
+                        </div>
+
+                        <div class="coluna_atri">
+                            <label>Title:</label>
+                            <input type="text" value="$OTR:/SCMTMS/UI_CMN/ADM_INFO">
+
+                            <label> Image::</label>
+                            <input type="text">
+
+                            <label> Padding:</label>
+                            <select>
+                                <option>Automatic (Default)</option>
+                            </select>
+
+                            <label> Style:</label>
+                            <input type="text">
+
+                            <label> Explanation Text:</label>
+                            <input type="text">
+                        </div>
+
+                    </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer>
+
+    </footer>
+
+</body>
+
+</html>
